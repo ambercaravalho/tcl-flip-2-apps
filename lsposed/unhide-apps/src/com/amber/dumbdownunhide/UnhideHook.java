@@ -104,7 +104,7 @@ public class UnhideHook implements IXposedHookLoadPackage {
 
     /** The subscription-lock pass: {@code static ArrayList f(ArrayList tiles, prefs)}. */
     private static final Fingerprint TILE_FILTER = new Fingerprint("filter", "tile filter",
-            "has_subscription", "hide_audio_bundle", "hide_smart_txt") {
+            "has_subscription", "hide_audio_bundle") {
         @Override
         boolean matches(Method m) {
             Class<?>[] params = m.getParameterTypes();
@@ -138,7 +138,7 @@ public class UnhideHook implements IXposedHookLoadPackage {
     private static final Fingerprint[] FINGERPRINTS = {TILE_FILTER, TILE_INJECTOR, MOUSE_CHECK};
 
     // Bump when a fingerprint changes, so results cached by an older module build are dropped.
-    private static final int CACHE_VERSION = 2;
+    private static final int CACHE_VERSION = 3;
     private static final String CACHE_FILE = "cache/dumbdown-unhide.properties";
     private static final String CACHE_NONE = "-";
 
