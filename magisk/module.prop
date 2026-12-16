@@ -1,0 +1,6 @@
+id=tcl_flip_fixes
+name=TCL Flip Fixes
+version=v1.0.0
+versionCode=1
+author=amber
+description=Unlocks every DumbDown Launcher tile, skips its dead activation screen and keeps the browser enabled, by writing the launcher's own settings at boot and blocking its defunct backend. Lets Google's Android System WebView replace the stock 2020 WebView. Turns off the permanent "LSPosed loaded" notification.

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.amber.tclflip">
+
+    <application
+        android:label="TCL Flip Tweaks"
+        android:allowBackup="false">
+
+        <meta-data
+            android:name="xposedmodule"
+            android:value="true" />
+        <meta-data
+            android:name="xposedminversion"
+            android:value="82" />
+        <meta-data
+            android:name="xposeddescription"
+            android:value="DumbDown Launcher: shows Magisk and Chrome, hides unused tiles (dumb keys, 2-factor auth, device setup, rideshare, signal, smart cal, free up space, smart txt, contact sync, roulette), renames smart music to spotify, and turns the cursor on for more apps. Lets Quack and the release notes through the backend block without your phone number, with Quack locations rounded to about 11 km. Settings and the browser: stay in light mode. System UI: no &quot;Battery is fully charged&quot; notification. Untick an app to drop its fixes." />
+        <meta-data
+            android:name="xposedscope"
+            android:value="com.offlineinc.dumbdownlauncher;com.android.settings;com.android.systemui;org.chromium.chrome" />
+    </application>
+</manifest>
