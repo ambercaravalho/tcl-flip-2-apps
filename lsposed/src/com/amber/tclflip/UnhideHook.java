@@ -85,6 +85,8 @@ final class UnhideHook {
     /** Extra packages that turn the cursor on when launched, like the browser does. */
     private static final Set<String> MOUSE_APPS = new HashSet<>(Arrays.asList(
         "com.aurora.store",
+        "com.aurral.aurralpocket",                                // Aurral
+        "io.homeassistant.companion.android",                     // Home Assistant
         "app.alextran.immich",
         "org.lsposed.manager",
         "me.lyft.android",

@@ -99,8 +99,8 @@ on-screen cursor. The module changes those choices. Each one is a list at the to
   settings tile; the keyboard keeps working.
 - **`RENAME`**: tiles to relabel. Currently smart music becomes "spotify".
 - **`MOUSE_APPS`**: apps that turn the cursor on when opened from the launcher, like the browser
-  does. Currently Aurora Store, Immich, LSPosed, Lyft, Magisk, My Tello, Pebble, Proton Mail,
-  Signal and Telegram.
+  does. Currently Aurora Store, Aurral, Home Assistant, Immich, LSPosed, Lyft, Magisk, My Tello,
+  Pebble, Proton Mail, Signal and Telegram.
 
 **Quack and release notes.** The Magisk module blocks Offline's server entirely. The LSPosed module
 lets exactly two kinds of request through, listed in `ALLOWED` in
